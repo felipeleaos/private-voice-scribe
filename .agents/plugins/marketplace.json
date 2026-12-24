@@ -1,0 +1,20 @@
+{
+  "name": "pvs-private-voice-scribe",
+  "interface": {
+    "displayName": "Private Voice Scribe"
+  },
+  "plugins": [
+    {
+      "name": "pvs",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

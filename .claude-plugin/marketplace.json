@@ -1,0 +1,24 @@
+{
+  "name": "pvs-private-voice-scribe",
+  "owner": {
+    "name": "felipeleaos"
+  },
+  "metadata": {
+    "description": "Local audio and video transcription with Whisper (faster-whisper large-v3), with subtitles and optional speaker labels with WhisperX."
+  },
+  "plugins": [
+    {
+      "name": "pvs",
+      "source": "./",
+      "description": "Private Voice Scribe (PVS): Transcreve áudio e vídeo no seu computador com Whisper (faster-whisper; WhisperX opcional)",
+      "keywords": [
+        "whisper",
+        "faster-whisper",
+        "whisperx",
+        "transcription",
+        "speech-to-text",
+        "subtitles"
+      ]
+    }
+  ]
+}

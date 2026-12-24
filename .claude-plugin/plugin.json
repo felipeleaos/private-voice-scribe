@@ -1,0 +1,20 @@
+{
+  "name": "pvs",
+  "version": "0.0.1",
+  "description": "Private Voice Scribe (PVS): Transcreve áudio e vídeo no seu computador com Whisper (faster-whisper; WhisperX opcional)",
+  "author": {
+    "name": "felipeleaos"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/felipeleaos/pvs-private-voice-scribe",
+  "repository": "https://github.com/felipeleaos/pvs-private-voice-scribe",
+  "keywords": [
+    "whisper",
+    "faster-whisper",
+    "whisperx",
+    "transcription",
+    "speech-to-text",
+    "subtitles"
+  ],
+  "displayName": "Private Voice Scribe"
+}
